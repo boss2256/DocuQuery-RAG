@@ -71,6 +71,15 @@ data/*.pdf
 data/*.docx
 data/*.doc
 
+# Project documentation files (not part of code)
+client\ requirements.txt
+client\ reuiqrements.txt
+project_details.txt
+Project_Structure.txt
+Project\ Overview.txt
+ISSUE_ANALYSIS.md
+PERFORMANCE_GUIDE.md
+
 # Cache files
 *.pkl
 *.pickle
