@@ -1,0 +1,134 @@
+[16:42, 7/27/2025] +65 9853 3423: Hi I saw your listing on Carousell. I was wondering if you do any capstone industry projects?
+[16:42, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): Yes of course!
+[16:43, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): Can you send over your PRD (project requirements description) so we can evaluate it
+Currently, this are the details that I have
+[16:47, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): okay ill take a look at it
+[16:47, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): is this an industry project (corporate) or undergrad proj?
+[16:47, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): and when do you need this completed by?
+[16:48, 7/27/2025] +65 9853 3423: Both actually, is part of my internship requirements with the school and the company
+[16:49, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): alright when do you need it by?
+[16:50, 7/27/2025] +65 9853 3423: Hmm currently I need to provide an update by 7 August, like does not have to be completed, just enough to show that I have done up something hahahaa.
+[16:50, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): alright, but you need the completed project right?
+[16:53, 7/27/2025] +65 9853 3423: Yeap thats by end September, so I was thinking with such project requirement, maybe can help me do up a basic/prototype version of it first? Then after that I can consider it project completion with you, then from there i will expand it on my own kind. Like add in more documentations all those.
+[16:54, 7/27/2025] +65 9853 3423: Is it possible?
+[17:41, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): Yes can, so basically in phases?
+[17:46, 7/27/2025] +65 9853 3423: Yes but hmm..can I check on the costing first?
+[21:24, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): have you been quoted by other vendors? If so, how much did the other vendors quote you? We will try our very best match to it with your expectations and requirements in mind to make sure you can save $$$
+[21:57, 7/27/2025] +65 9853 3423: Ah currently I haven check with other vendors yet. Your org is the first one I have approached
+[22:14, 7/27/2025] ProjectsAnywhere (Formerly MobiusLabs): ok can let me take a look at it ill get back to you soon tonight
+[01:25, 7/28/2025] ProjectsAnywhere (Formerly MobiusLabs): Thanks for the overview earlier. To proceed smoothly, I’d like to check a few tech preferences. Does your company or school expect the prototype to be built in any specific language or framework (e.g. Python, JavaScript)? And would a simple interface using Streamlit or Gradio be sufficient for the demo phase, or are you hoping for something more like a full web UI? Also, will local setup be enough, or do they expect it hosted on the cloud (AWS, Azure, etc)? This helps me scope it exactly to what’s needed
+[01:27, 7/28/2025] ProjectsAnywhere (Formerly MobiusLabs): Would you like the AI chatbot to also receive and process internal policy or SOP documents as context? For example, do you want to be able to upload or feed these documents into the system so the bot can retrieve relevant sections and generate answers or policy drafts ??
+[06:14, 7/28/2025] +65 9853 3423: I think no pref in terms of language or framework, but I prefer base to be python. Maybe we do a simple one first like gradio for demo? Local setup for now will do.
+[06:15, 7/28/2025] +65 9853 3423: Currently our company dont have any official internal sop or policies as its a new startup. But if have the feature to upload or feed those documents for future, that would be good
+[11:18, 7/28/2025] ProjectsAnywhere (Formerly MobiusLabs): Yup okay can
+[11:19, 7/28/2025] ProjectsAnywhere (Formerly MobiusLabs): just to help us propose the most suitable feature set and avoid overbuilding or underdelivering, could I check what budget range you are comfortable with for this project? Even a rough estimate is fine. This allows us to tailor the scope more accurately, whether that means focusing on a simple UI, basic retrieval features, or a more complete prototype. Once we know your range, we can advise which features fit best and make sure everything stays aligned with your expectations.
+[14:24, 7/28/2025] +65 9853 3423: Oh hmm 300-500 there?
+[14:24, 7/28/2025] +65 9853 3423: 500 is prob my max, if can lower then lower ahahha
+[16:05, 7/28/2025] ProjectsAnywhere (Formerly MobiusLabs): Alright no worries. Will have the team discuss further on this. Will probably update tonight.
+[22:52, 7/28/2025] +65 9853 3423: Okay thanks
+[00:00, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Thank you for confirming. We will proceed with the Standard Quote of $420 SGD to deliver Phase 1 of the AI chatbot prototype by 7 August, covering core RAG functionality, a simple interface, and a curated knowledge base. After the initial demo, we can continue enhancing the system through August and September, with further requirements to be discussed separately as the project evolves.
+[00:01, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): The scope for this phase includes:
+
+1) A Python-based AI chatbot using Gradio for a simple interface
+
+2) Integration of a basic Retrieval-Augmented Generation (RAG) pipeline
+
+3) A curated knowledge base comprising sample HR and IT policies, plus select content from ISO 27001 and ISO 9001
+
+4) Functionality to draft, amend, and retrieve policy content based on prompts
+
+5) Basic documentation for setup, data loading, and usage instructions
+[00:01, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): What do you think?
+[00:26, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Would you want a zoom meeting to go through the process and approach we are taking ?
+[07:19, 7/29/2025] +65 9853 3423: Hi, yes, lets have a zoom meeting to go through the process and approach.
+
+Due to certain circumstances, if I need to have the prototype before 7 August, lets say 5 August, would it be possible?
+
+The full source code will be given to me right? I will have to submit it to the sch and my company for checking.
+
+Additionally, if I am satisfied with the product during phase 1, and would not like to continue on phase 2 etc, it is okay right?
+[07:25, 7/29/2025] +65 9853 3423: Also, what AI will you be using?
+[14:23, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Noted, we will target 5 August for the Phase 1 delivery and ensure the full source code is provided for your submission. No issue if you choose not to proceed with Phase 2 after reviewing the prototype. For the AI model, we can explore cost-efficient LLMs such as the current GPT or Gemini options depending on performance and budget fit. Will confirm the final choice shortly. What about scheduling a call tomorrow to go through everything in detail?
+[14:23, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Yes the full source code will be zipped and handed over.
+[14:25, 7/29/2025] +65 9853 3423: Would it be possible to use an open source model instead? Would there be any remind ovation
+[14:53, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Will update you later. Will need to check
+[16:02, 7/29/2025] +65 9853 3423: Okay
+[16:42, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Yes, can use an open source model as an alternative. Just to clarify, I believe you meant “remind ovation” as “remuneration” or perhaps “limitation”? If you can confirm that, it’ll help. Also, do note that implementing an open source model will need a bit of extra research and setup time, and it will take up significant local disk space depending on the model size. Will update you once we’ve scoped the options and feasibility.
+[16:42, 7/29/2025] +65 9853 3423: Ya limitations
+[16:43, 7/29/2025] +65 9853 3423: Apologies for the typo
+[16:44, 7/29/2025] +65 9853 3423: Okay thanks. Maybe can use a small model for the prototype first? I am not sure what is the best approach for this
+[17:16, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Don’t worry we will try to tinker around with te different models.
+[17:18, 7/29/2025] +65 9853 3423: Okay, can I check how the payment works?
+[17:34, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Since this is a fairly involved project with multiple requirements, we’re allowing a 50/50 deposit structure. If possible, you can transfer the initial $210 SGD first so we can start planning and preparing the environment tonight, then proceed with execution and aim to deliver the prototype within the next week. This also allows our engineers to allocate time and resources accordingly.
+[17:37, 7/29/2025] +65 9853 3423: Okay, can send me the payment details?
+[17:38, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Great! You can paynow to 88742030 once you're ready and we will confirm the project and begin work!
+[17:38, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Name is NU
+[18:04, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Received! Project confirmed and we will begin work
+[18:04, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Do make an offer on our carousel so you can leave a review after!
+[18:04, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): https://carousell.app.link/qvC6dvxvoVb
+[18:16, 7/29/2025] +65 9853 3423: Okay
+[18:17, 7/29/2025] +65 9853 3423: Can I check what time is the call tomorrow? Will it be via zoom or teams or?
+[19:26, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Most likely zoom, timing not yet confirmed, would you want to do tonight?
+[19:27, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Do you have any wireframe or design in mind for the app? Or no preference, we can design it from scratch
+[19:27, 7/29/2025] +65 9853 3423: Can I check what time? Cuz im still out for dinner hahaha
+[19:27, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): What time will you be free tonight?
+[19:27, 7/29/2025] +65 9853 3423: I think something like chatgpt or deepseek will do, wait is there context storage all those?
+[19:28, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Depends on the model, but don’t worry we will figure and evaluate based on the use case
+[19:28, 7/29/2025] +65 9853 3423: Can we set at 9.30pm first?
+[19:29, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Sure, the call later will just serve as a requirement and a discovery call, you can reiterate your requirments so that we can put in our backlog, (e.g. design requirments, constraints, how many pdf for context, file types accepted)
+[19:29, 7/29/2025] +65 9853 3423: Okay
+[19:30, 7/29/2025] +65 9853 3423: Just out of curiosity, is your team made out of students or adults?
+[19:31, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Adults 😅
+[19:31, 7/29/2025] +65 9853 3423: Ah okok thanks!!
+[19:31, 7/29/2025] +65 9853 3423: As long as your team dont have school professors I am fine
+[19:31, 7/29/2025] +65 9853 3423: Or at least not from my sch hahhaa
+[19:32, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Haha don’t worry we provide outsourcing services to both corporate and students, and we keep all of our clients identities confidential
+[19:33, 7/29/2025] +65 9853 3423: Alright, thank you!!
+[21:18, 7/29/2025] +65 9853 3423: Will there be a zoom link sent to me?
+[21:20, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Give us a moment
+[21:21, 7/29/2025] +65 9853 3423: Okay
+[21:21, 7/29/2025] +65 9853 3423: Im ready already
+[21:23, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Let’s push to 940, can?
+[21:24, 7/29/2025] +65 9853 3423: Can no worries
+[21:24, 7/29/2025] +65 9853 3423: thanks
+[21:35, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): ProjectsAnywhere is inviting you to a scheduled Zoom meeting.
+
+Topic: AI-Powered Policy Assistant Project
+Time: Jul 29, 2025 09:45 PM Singapore
+Join Zoom Meeting
+https://zoom.us/j/94579607000?pwd=rleD9vhQGjagxs0KSCwoxUaob0x98I.1
+
+Meeting ID: 945 7960 7000
+Passcode: 2q8Kkk
+[21:46, 7/29/2025] +65 9853 3423: Hi, is ur side ready?
+[21:47, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Zoom is up. Give is a moment to get everyone to enter the call
+[22:10, 7/29/2025] +65 9853 3423: Hi sorry, just one question. So going by the idea proposed, does it mean the bot can only refer to one document, for example I upload a policy and i want to check with both ISO27001 and NIST, is that possible?
+[22:13, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Nope, not one document, it should be designed to refer to multiple, but it only depends on how many context tokens the LLM can refer
+[22:14, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): For example some llm have 100k tokens of understanding some have 1 million
+[22:14, 7/29/2025] +65 9853 3423: Ah okok icic
+[22:14, 7/29/2025] +65 9853 3423: Thanks!!
+[22:15, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): An example of the token window, the larger your document size, the more hallucinated ur LLM becomes
+[22:18, 7/29/2025] +65 9853 3423: Oh I see, so honestly having more tokens is better, reducing hallucinations?
+[23:31, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Depends on what LLM model it is, and how they’re trained , n the methods they’re trained on
+[23:31, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): Not necessarily
+[23:32, 7/29/2025] ProjectsAnywhere (Formerly MobiusLabs): This is just showing that the more context or tokens being fed to the LLM, it will hallucinate more, let’s say, “LLM A” is only trained with a 100k tokens context window, and if you upload a document that contains maybe 20 pages 50k tokens vs a 40 page document with 90k tokens, the RAG model can infer from the 20 page with lesssr hallucination than the 40pg document
+[06:33, 7/30/2025] +65 9853 3423: Ohhh icic
+[13:31, 7/31/2025] +65 9853 3423: Hi, may I have a very brief update on the proj? Just to understand the progress
+[17:01, 7/31/2025] ProjectsAnywhere (Formerly MobiusLabs): No updates yet!
+[17:57, 7/31/2025] +65 9853 3423: Okayy
+[08:40, 8/4/2025] +65 9853 3423: Morningg, is there any updates?
+😊
+[11:53, 8/4/2025] ProjectsAnywhere (Formerly MobiusLabs): I will give you the progress updates on 5 Aug, and the prototype for your delivery by 6 Aug as planned.
+[11:54, 8/4/2025] +65 9853 3423: Oh can, thanks!! Paiseh for disturbing
+[11:55, 8/4/2025] ProjectsAnywhere (Formerly MobiusLabs): It’s fine!
+[11:55, 8/4/2025] ProjectsAnywhere (Formerly MobiusLabs): Appreciate your understanding!
+[07:33, 8/5/2025] +65 9853 3423: Hi, can I just check if there will be a software architecture diagram provided?
+[19:33, 8/5/2025] +65 9853 3423: Hi, any progress report?
+[20:18, 8/5/2025] +65 9853 3423: progress updates*
+[21:56, 8/5/2025] +65 9853 3423: I go rest today le, you let me know of the prototype and progress update together tomorrow bah
+[00:37, 8/6/2025] ProjectsAnywhere (Formerly MobiusLabs): Will send progress updates tomorrow morning.
+[05:47, 8/6/2025] +65 9853 3423: Okay thanks
+[12:41, 8/6/2025] +65 9853 3423: Ello, any progress updates? ahahaha
+[12:41, 8/6/2025] +65 9853 3423: is afternoon already
+[12:41, 8/6/2025] +65 9853 3423: and I assume the prototype can be delivered tdy?
+[12:41, 8/6/2025] ProjectsAnywhere (Formerly MobiusLabs): yup by todya

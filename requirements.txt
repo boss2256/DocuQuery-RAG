@@ -1,0 +1,18 @@
+# Requirements for AI Policy Chatbot Prototype
+# Core libraries
+gpt4all
+gradio
+sentence-transformers
+pandas
+PyPDF2
+numpy
+# Document processing
+python-docx
+# LangChain for RAG
+langchain
+langchain-community
+chromadb
+# Optional for diagrams
+graphviz
+# For token counting
+transformers
